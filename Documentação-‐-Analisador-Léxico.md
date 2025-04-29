@@ -1,5 +1,3 @@
-# Documentação do Analisador Léxico do Compilador de C para Português
-
 ## Introdução
 
 O arquivo **lexer.l**, criado com **Flex**, identifica os principais elementos da linguagem **C** para possibilitar seu versionamento em **português**. Dessa forma, o analisador léxico apoia na criação dos **tokens** que serão usados por um **parser**, criado com o **Bison**. 
